@@ -1,0 +1,1 @@
+![logo](https://github.com/kopana/github.io/blob/master/images/logo_kount_horizontal.png)
