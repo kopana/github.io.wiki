@@ -1,8 +1,8 @@
 # WIKI Side Bar 
 * [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+* [Testing][testing]
+* [Test Helper][test_helper]
 
 [home]: https://github.com/kopana/github.io/wiki/Home
-[Testing]: https://github.com/kopana/github.io/wiki/Testing
-[Test Helper]: https://github.com/kopana/github.io/wiki/User-manual
+[testing]: https://github.com/kopana/github.io/wiki/Testing
+[test_helper]: https://github.com/kopana/github.io/wiki/User-manual
