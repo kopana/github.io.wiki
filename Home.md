@@ -1,5 +1,5 @@
 
-[Kount](images/logo_kount_horizontal.png)
+![Kount](https://github.com/kopana/github.io/blob/master/images/logo_kount_horizontal.png)
 ==========================================
 
 We have the resources **developers** need to add enterprise-level fraud protection to your ecommerce site. 
