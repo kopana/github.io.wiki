@@ -5,4 +5,4 @@
 
 [home]: https://github.com/kopana/github.io/wiki/Home
 [testing]: https://github.com/kopana/github.io/wiki/Testing
-[test_helper]: https://github.com/kopana/github.io/wiki/User-manual
+[test_helper]: https://github.com/kopana/github.io/wiki/Test-Helper
